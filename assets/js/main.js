@@ -59,3 +59,32 @@ function samakanAnimasi() {
   });
 }
 addEventListener('load', () => requestAnimationFrame(samakanAnimasi));
+
+// Menu untuk ponsel dan tablet
+const tombolMenu = document.querySelector('.menu');
+const menu = document.getElementById('menu-utama');
+function aturMenu(terbuka) {
+  menu.classList.toggle('buka-menu', terbuka);
+  tombolMenu.setAttribute('aria-expanded', String(terbuka));
+  tombolMenu.setAttribute('aria-label', terbuka ? 'Tutup menu' : 'Buka menu');
+}
+tombolMenu.addEventListener('click', () => aturMenu(tombolMenu.getAttribute('aria-expanded') !== 'true'));
+menu.addEventListener('click', (e) => { if (e.target.closest('a')) aturMenu(false); });
+document.addEventListener('click', (e) => { if (!e.target.closest('#top')) aturMenu(false); });
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && tombolMenu.getAttribute('aria-expanded') === 'true') { aturMenu(false); tombolMenu.focus(); }
+});
+
+// Animasi hero dan mockup digambar dengan ukuran tetap, lalu diperkecil mengikuti lebar layar.
+// Angka pertama adalah lebar bagian yang tampil di tablet, angka kedua di ponsel.
+const ponsel = matchMedia('(max-width: 767px)');
+const LEBAR = { mosaik: [1160, 696], mockup: [684, 652] };
+function aturSkala() {
+  Object.entries(LEBAR).forEach(([kelas, [tablet, hp]]) => {
+    document.querySelectorAll('.' + kelas).forEach((el) => {
+      el.style.setProperty('--skala', el.clientWidth / (ponsel.matches ? hp : tablet));
+    });
+  });
+}
+addEventListener('resize', aturSkala);
+aturSkala();

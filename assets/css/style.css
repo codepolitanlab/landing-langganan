@@ -1,7 +1,6 @@
 /* Landing page langganan CODEPOLITAN */
 html{scroll-behavior:smooth}
 [hidden]{display:none!important}
-.halaman{min-width:1200px}
 body{margin:0;background:#ffffff}
 a{color:inherit}
 a:hover{color:#0D6F68}
