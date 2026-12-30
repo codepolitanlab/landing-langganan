@@ -46,8 +46,6 @@ summary::-webkit-details-marker{display:none}
 summary:hover{color:#0D6F68}
 details[open] .buka,details:not([open]) .tutup{display:none}
 #mitra img{mix-blend-mode:multiply}
-#mitra li{border-left:1px solid #d3dad9;border-top:1px solid #d3dad9}
-#mitra li:nth-child(4n+1){border-left:0}
 @keyframes kilau{0%,55%,100%{opacity:0}78%{opacity:.45}}
 .kilau{animation:kilau 8s ease-in-out infinite}
 .ubin{position:absolute;left:0;top:0;width:116px;height:116px;display:flex;align-items:center;justify-content:center;animation:none 40.8s cubic-bezier(.6,0,.2,1) infinite}
@@ -274,5 +272,28 @@ details[open] .buka,details:not([open]) .tutup{display:none}
 .u-jalan{position:absolute;right:112px;bottom:0;height:34px;padding:0 15px;border-radius:9px;display:flex;align-items:center;gap:8px;box-shadow:inset 0 0 0 1px #00201c;font-size:13px;font-weight:600;animation:ujalan 20s ease-out infinite}
 .u-bar{display:block;height:100%;border-radius:3px;background:#12A594;transform:scaleX(.067);transform-origin:0 50%;animation:ubar 20s ease-out infinite}
 .u-ring{stroke-dasharray:100;stroke-dashoffset:100;animation:uring 20s ease-out infinite}
+.mentor{display:flex;align-items:stretch;min-height:236px;border-radius:18px;overflow:hidden;background:#ffffff;box-shadow:0 1px 2px rgba(0,60,52,.05),0 10px 24px -10px rgba(0,60,52,.18)}
+.mentor img{flex:0 0 192px;width:192px;height:0;min-height:100%;object-fit:cover;object-position:50% 0;display:block;background:#1c2b2c}
+.mentor div{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;padding:22px 26px}
+.mentor h3{margin:0;font-size:21px;line-height:1.3;font-weight:600;letter-spacing:-.02em;color:#00201c}
+.mentor strong{margin-top:3px;font-size:15px;line-height:1.45;font-weight:600;color:#0B7A6D}
+.mentor p{margin:11px 0 0;font-size:15.5px;line-height:1.55;color:#4b5b58;text-wrap:pretty}
+.mentor .ahli{display:flex;align-items:flex-start;gap:9px;margin-top:12px;font-size:15px;line-height:1.45;font-weight:600;color:#00201c}
+.mentor .ahli svg{flex:none;margin-top:2px}
+.p-besar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.p-kotak{display:flex;flex-direction:column;padding:30px 34px 32px;border-radius:22px}
+.p-atas{display:flex;align-items:center;justify-content:space-between;gap:20px;height:44px}
+.p-logo{display:flex;align-items:center;gap:26px}
+.p-thn{font-size:16px;line-height:1.4;font-weight:600;color:#00201c;white-space:nowrap}
+.p-kotak .p-angka{margin:38px 0 0;font-size:17px;line-height:1.4;font-weight:600;color:#00201c}
+.p-kotak .p-angka b{display:block;font-size:84px;line-height:1;font-weight:600;letter-spacing:-.045em}
+.p-kotak h3{margin:24px 0 0;font-size:22px;line-height:1.3;font-weight:600;letter-spacing:-.02em}
+.p-kotak h3+p{margin:6px 0 0;font-size:17px;line-height:1.55;color:#4b5b58;text-wrap:pretty}
+.p-daftar{list-style:none;margin:0;padding:0;border-top:1px solid #d3dad9}
+.p-daftar li{display:grid;grid-template-columns:112px 236px minmax(0,1fr) 120px;column-gap:28px;align-items:center;min-height:104px;padding:16px 0;box-sizing:border-box;border-bottom:1px solid #d3dad9}
+.p-daftar h3{margin:0;font-size:19px;line-height:1.35;font-weight:600;letter-spacing:-.015em}
+.p-daftar h3+p{margin:3px 0 0;font-size:16px;line-height:1.5;color:#4b5b58;text-wrap:pretty}
+.p-daftar .p-angka{margin:0;text-align:right;font-size:15px;line-height:1.35;color:#4b5b58}
+.p-daftar .p-angka b{display:block;font-size:32px;line-height:1.1;font-weight:600;letter-spacing:-.03em;color:#00201c}
 @media (prefers-reduced-motion:reduce){.ubin,.ubin i{animation:none}.kilau{animation:none}.d-lap,.d-gulir,.d-r,.d-target,.d-pilih,.d-kursor,.d-putar,.d-tekan,.d-c1,.d-c2,.d-c3,.d-c4,.d-c5,.d-sert,.d-segel,.d-klaim,.d-aktif{animation:none}.langkah{animation:none}.j-A,.j-gulir,.j-turun,.j-r u,.j-s1,.j-s2,.j-s4,.j-maju,.j-tekan,.d-kursor.j-kursor{animation:none}.u-A,.u-B,.u-C,.u-gulir,.u-r u,.u-q1,.u-q2,.u-q3,.u-p1,.u-ketik,.u-hasil,.u-jalan,.u-n1,.u-n2,.u-bar,.u-ring,.u-h0,.u-h1,.u-h2,.u-h3,.d-kursor.u-kursor{animation:none}.role{transition:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
