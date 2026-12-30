@@ -7,14 +7,14 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media (max-width:1199px){
   :root{--tepi:40px}
   .halaman{overflow-x:clip}
-  .garis-tepi,.rel i{display:none}
-  section[id],#top{scroll-margin-top:16px}
+  .garis-tepi,.sisi{display:none}
+  section[id]{scroll-margin-top:80px}
 
   #roadmap,#platform,#jalur,#uji,#mentor,#program,#testimoni,#karya>div,#harga>div:last-child{padding-left:var(--tepi)!important;padding-right:var(--tepi)!important}
-  #top,main,#angka,#faq{padding-left:var(--tepi)!important;padding-right:var(--tepi)!important}
+  #navbar,main,#angka,#faq{padding-left:var(--tepi)!important;padding-right:var(--tepi)!important}
 
   /* menu */
-  #top{z-index:20;background:#fff}
+  #navbar{z-index:20;background:#fff}
   .menu{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin-right:-12px;padding:0;border:0;border-radius:12px;background:none;color:#00201c;cursor:pointer}
   .menu span,.menu span::before,.menu span::after{display:block;width:22px;height:2px;border-radius:2px;background:currentColor;transition:transform .2s ease,background-color .2s ease}
   .menu span{position:relative}
@@ -26,7 +26,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .nav{display:none!important;position:absolute;left:0;right:0;top:100%;padding:8px var(--tepi) 24px;box-sizing:border-box;background:#fff;border-top:1px solid #d3dad9;box-shadow:0 24px 40px -24px rgba(0,60,52,.35);font-size:17px!important}
   .nav.buka-menu{display:flex!important;flex-direction:column;align-items:stretch!important;gap:0!important}
   .nav a,.nav button{box-sizing:border-box;justify-content:space-between;min-height:54px;border-bottom:1px solid #e6ebea;text-align:left}
-  .nav a.garis{justify-content:center;margin-top:20px;border-bottom:0;font-size:17px}
+  .nav a.garis{justify-content:center;margin-top:20px;border-bottom:0;font-size:17px!important}
 
   /* animasi hero: ukurannya mengikuti lebar layar lewat --skala dari main.js */
   .mosaik{width:100%!important;height:auto!important;aspect-ratio:1160/464}
@@ -70,8 +70,9 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media (max-width:767px){
   :root{--tepi:20px}
   .halaman{font-size:16px}
-  #top{height:64px!important}
-  #top img{height:30px!important}
+  section[id]{scroll-margin-top:64px}
+  #navbar{height:64px!important}
+  #navbar img{height:30px!important}
 
   .halaman h2{font-size:32px!important;line-height:1.15!important}
   .kepala{flex-direction:column;align-items:flex-start!important;gap:20px!important}
@@ -178,4 +179,4 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   footer{padding:32px var(--tepi) 36px!important;font-size:15px!important}
 }
 
-@media (max-width:1199px){#mitra li img{max-width:84%}}
+@media (max-width:1199px){#mitra{padding-left:0!important;padding-right:0!important}#mitra li img{max-width:84%}}

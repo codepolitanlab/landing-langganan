@@ -7,19 +7,20 @@ a:hover{color:#0D6F68}
 a:focus-visible,button:focus-visible,summary:focus-visible,.shelf:focus-visible{outline:3px solid #0D847B;outline-offset:3px}
 .utama{display:inline-block;box-sizing:border-box;padding:17px 30px;border-radius:12px;background:#00201c;color:#ffffff;font-size:17px;line-height:1.3;font-weight:600;text-decoration:none;white-space:nowrap}
 .utama:hover{background:#0b4a43;color:#ffffff}
-.utama.terang{background:#A6DFD5;color:#00201c}
-.utama.terang:hover{background:#c3ebe4;color:#00201c}
+.utama.terang{background:#10a594;color:#ffffff}
+.utama.terang:hover{background:#0d8f80;color:#ffffff}
 .garis{display:inline-block;flex:0 0 auto;box-sizing:border-box;padding:13px 22px;border-radius:12px;background:#ffffff;box-shadow:inset 0 0 0 1px #00201c;color:#00201c;font-size:16px;line-height:1.4;font-weight:600;text-decoration:none;white-space:nowrap}
 .garis:hover{background:#A6DFD5;color:#00201c}
 .nav a,.nav button{display:inline-flex;align-items:center;gap:5px;padding:12px 0;border:0;background:none;color:#33423f;font:inherit;text-decoration:none;white-space:nowrap;cursor:pointer}
 .nav a:hover,.nav button:hover{color:#0D6F68}
-.nav [aria-current]{color:#00201c;font-weight:700}
+.nav{text-transform:uppercase;letter-spacing:.03em}
+.atas{position:sticky;top:0;z-index:30;background:#ffffff}
+.sisi{position:absolute;top:0;bottom:0;left:calc(50% - 580px);width:1159px;border-left:1px solid #d3dad9;border-right:1px solid #d3dad9;pointer-events:none}
+section[id]{scroll-margin-top:80px}
 .rel{position:relative;z-index:1;height:1px;background:#d3dad9}
-.rel i{position:absolute;top:-3px;width:7px;height:7px;background:#00201c;left:calc(50% - 583px)}
-.rel i+i{left:calc(50% + 576px)}
 .durasi button{min-height:44px;padding:0 20px;border:0;border-radius:9px;background:transparent;color:#d9efeb;font:600 15px 'Plus Jakarta Sans',system-ui,sans-serif;cursor:pointer;white-space:nowrap}
 .durasi button:hover{background:rgba(166,223,213,.14)}
-.durasi button[aria-pressed="true"]{background:#A6DFD5;color:#00201c}
+.durasi button[aria-pressed="true"]{background:#ffffff;color:#00201c}
 .garis-terang{display:block;box-sizing:border-box;padding:16px 20px;border-radius:12px;box-shadow:inset 0 0 0 1px #A6DFD5;color:#ffffff;font-size:16px;line-height:1.4;font-weight:600;text-align:center;text-decoration:none}
 .garis-terang:hover{background:#A6DFD5;color:#00201c}
 #harga a:focus-visible,#harga button:focus-visible{outline-color:#F9A8B2}
